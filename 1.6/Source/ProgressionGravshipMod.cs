@@ -7,7 +7,7 @@ namespace ProgressionGravship
     {
         public ProgressionGravshipMod(ModContentPack pack) : base(pack)
         {
-            new Harmony("ProgressionGravshipMod").PatchAll();
+            new Harmony("ProgressionGravshipMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
     }
     
